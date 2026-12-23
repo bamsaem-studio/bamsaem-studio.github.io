@@ -4,48 +4,112 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>밤샘 스튜디오</title>
-<meta name="description" content="혼자 밤새 만드는 모바일 게임, 밤샘 스튜디오">
+<meta name="description" content="혼자, AI와 같이 만드는 아이폰 게임 — 밤샘 스튜디오">
+<meta property="og:title" content="밤샘 스튜디오">
+<meta property="og:description" content="혼자, AI와 같이 만드는 아이폰 게임">
 <style>
   :root { color-scheme: dark; }
   * { box-sizing: border-box; }
   body { margin: 0; min-height: 100vh; background: #0f1220; color: #e8e9f0;
          font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif;
          line-height: 1.6; }
-  main { max-width: 640px; margin: 0 auto; padding: 72px 24px 48px; }
+  main { max-width: 640px; margin: 0 auto; padding: 64px 20px 48px; }
   h1 { font-size: 28px; margin: 0 0 4px; letter-spacing: -0.02em; }
-  .tag { color: #9aa0bd; margin: 0 0 48px; }
+  .tag { color: #9aa0bd; margin: 0 0 40px; }
   h2 { font-size: 14px; color: #9aa0bd; font-weight: 600; margin: 0 0 12px; }
-  .game { display: block; padding: 18px 20px; border-radius: 14px; background: #181c30;
-          color: inherit; text-decoration: none; margin-bottom: 12px; }
-  .game:hover { background: #20253d; }
-  .game b { display: block; font-size: 17px; }
-  .game span { color: #9aa0bd; font-size: 14px; }
-  footer { margin-top: 48px; color: #9aa0bd; font-size: 14px; }
+  .game { display: flex; gap: 16px; align-items: center; padding: 16px; border-radius: 16px;
+          background: #181c30; margin-bottom: 12px; }
+  .game img { width: 72px; height: 72px; border-radius: 16px; flex: none; }
+  .info { flex: 1; min-width: 0; }
+  .info b { display: block; font-size: 17px; line-height: 1.35; }
+  .info .desc { color: #9aa0bd; font-size: 14px; display: block; margin-top: 2px; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin-top: 10px; }
+  .store { display: inline-block; padding: 6px 14px; border-radius: 999px; background: #e8e9f0; color: #0f1220;
+           font-size: 14px; font-weight: 700; text-decoration: none; }
+  .store:hover { background: #fff; }
+  .soon { display: inline-block; padding: 6px 14px; border-radius: 999px; background: #2a3050; color: #c9ccff;
+          font-size: 14px; font-weight: 700; }
+  .sub { color: #9aa0bd; font-size: 13px; }
+  .sub:hover { color: #c9ccff; }
+  footer { margin-top: 40px; color: #9aa0bd; font-size: 14px; line-height: 1.9; }
   footer a { color: #c9ccff; }
 </style>
 </head>
 <body>
 <main>
   <h1>밤샘 스튜디오</h1>
-  <p class="tag">혼자 밤새 만드는 모바일 게임</p>
+  <p class="tag">혼자, AI와 같이 만드는 아이폰 게임</p>
 
   <h2>게임</h2>
-  <a class="game" href="onemoreforge/">
-    <b>한번더강화 : 방치형 RPG</b>
-    <span>검 강화 · 무기 키우기 · iOS · <u>고객 지원 · 개인정보 · 확률 정보</u></span>
-  </a>
-  <a class="game" href="onemoresummon/">
-    <b>한번더소환 : 랜덤 디펜스</b>
-    <span>운빨 합성 · 히든 조합 · iOS · <u>고객 지원 · 개인정보 · 확률 정보</u></span>
-  </a>
-  <a class="game" href="https://apps.apple.com/kr/app/id6829224477">
-    <b>데뷔까지 몇 회차? : 회귀 아이돌 키우기</b>
-    <span>연습생 회귀 육성 · 연애 시뮬레이션 · iOS</span>
-  </a>
+
+  <div class="game">
+    <img src="img/elevator.png" alt="">
+    <div class="info">
+      <b>한명더 : 만원 엘리베이터</b>
+      <span class="desc">한 명 더 태울수록 요금이 뛰고, 넘치면 추락 · 광고 없음</span>
+      <div class="row">
+        <a class="store" href="https://apps.apple.com/kr/app/id6849200091">App Store</a>
+        <a class="sub" href="elevator/">고객 지원 · 개인정보</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="game">
+    <img src="img/onemoreforge.png" alt="">
+    <div class="info">
+      <b>한번더강화 : 방치형 RPG</b>
+      <span class="desc">멈출까, 한 번 더? 검 강화 · 무기 키우기 · 무료</span>
+      <div class="row">
+        <a class="store" href="https://apps.apple.com/kr/app/id6846379049">App Store</a>
+        <a class="sub" href="onemoreforge/">고객 지원 · 개인정보 · 확률 정보</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="game">
+    <img src="img/onemoresummon.png" alt="">
+    <div class="info">
+      <b>한번더소환 : 랜덤 디펜스</b>
+      <span class="desc">운빨 합성 · 히든 조합 · 무료</span>
+      <div class="row">
+        <span class="soon" data-app="6846429184">곧 출시</span>
+        <a class="sub" href="onemoresummon/">고객 지원 · 개인정보 · 확률 정보</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="game">
+    <img src="img/debut.png" alt="">
+    <div class="info">
+      <b>데뷔까지 몇 회차? : 회귀 아이돌 키우기</b>
+      <span class="desc">데뷔에 실패하면 연습생 첫날로 · 회귀 육성</span>
+      <div class="row">
+        <a class="store" href="https://apps.apple.com/kr/app/id6829224477">App Store</a>
+      </div>
+    </div>
+  </div>
 
   <footer>
+    만드는 과정이랑 숫자는 스레드에 올려요 · <a href="https://www.threads.net/@bamsaemstudio">@bamsaemstudio</a><br>
     문의 · <a href="mailto:bamsaemstudio@gmail.com">bamsaemstudio@gmail.com</a>
   </footer>
 </main>
+<script>
+// 「곧 출시」 게임이 앱스토어에 나오면 알아서 App Store 버튼으로 바뀐다 (앱스토어 공개 조회, 실패하면 그대로)
+document.querySelectorAll(".soon[data-app]").forEach(function (el, i) {
+  var cb = "__lk" + i;
+  window[cb] = function (r) {
+    if (r && r.resultCount > 0) {
+      var a = document.createElement("a");
+      a.className = "store"; a.textContent = "App Store";
+      a.href = "https://apps.apple.com/kr/app/id" + el.dataset.app;
+      el.replaceWith(a);
+    }
+  };
+  var s = document.createElement("script");
+  s.src = "https://itunes.apple.com/lookup?id=" + el.dataset.app + "&country=kr&callback=" + cb;
+  document.body.appendChild(s);
+});
+</script>
 </body>
 </html>
